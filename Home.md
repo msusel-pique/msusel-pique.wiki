@@ -33,7 +33,8 @@ These properties are then measured by tools, the lowest layer of the software qu
 
 _Source: [QATCH - An adaptive framework for software product quality assessment](https://www.sciencedirect.com/science/article/pii/S0957417417303883)_
 
-As the image illustrates, there is not a 1:1 relationship between any of the levels of tool -> property -> characteristic. For example, measuring the total lines of code of a project (which would be a tool) is relevant to inferring security (a larger project likely exposes more vulnerabilities) as well maintainability (a larger project is less maintainable). Therefore, the QATCH framework is a connected graph wherein a node shares an edge with all of its parent-layer nodes and all of its child-layer nodes. What makes each property and characteristic unique is the relative weights it assigns to each of the connecting edges.
+As the image illustrates, there is not a 1:1 relationship between any of the levels of 
+tool -> property -> characteristic. For example, measuring the total lines of code of a project (which would be a tool) is relevant to inferring security (a larger project likely exposes more vulnerabilities) as well maintainability (a larger project is less maintainable). Therefore, the QATCH framework is a connected graph wherein a node shares an edge with all of its parent-layer nodes and all of its child-layer nodes. What makes each property and characteristic unique is the relative weights it assigns to each of the connecting edges.
 
 # Recommended Reading
 ## Articles
